@@ -1,0 +1,92 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f9f9f9;
+    color: #333;
+  }
+  
+  header {
+    background-color: #2b6cb0;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+  }
+  
+  nav a {
+    color: white;
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+  }
+  
+  .content, .blog-posts {
+    width: 80%;
+    margin: 30px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  }
+  .blog-posts article {
+    margin-bottom: 30px;
+    border-bottom: 1px solid #ddd;
+    padding-bottom: 15px;
+  }
+  
+  .blog-posts img {
+    width: 200px;
+    height: auto;
+    border-radius: 10px;
+    
+  }
+  .content img{
+    margin: 5px 0px;
+  }
+ .content img:hover{
+  width: 155px;
+  transition: 0.3s;
+  
+ } 
+  img{
+    border-radius: 10px;
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+  }
+  
+  input, textarea {
+    margin-bottom: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    border: 1px solid #aaa;
+  }
+  
+  button {
+    padding: 10px;
+    background-color: #2b6cb0;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #fff;
+    color: #2b6cb0;
+    transition: 0.9s;
+    border: 1px solid #2b6cb0 ;
+  }
+  
+  footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #2b6cb0;
+    color: white;
+  }
+  
